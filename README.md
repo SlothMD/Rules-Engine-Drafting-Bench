@@ -17,6 +17,8 @@ Create a clean landing place for:
 - [Constraints](./docs/Constraints.md)
 - [Success Criteria](./docs/Success-Criteria.md)
 - [Requirements](./docs/Requirements.md)
+- [Canonical Spec](./docs/Canonical-Spec.md)
+- [AI And Resolution Notes](./docs/AI-And-Resolution-Notes.md)
 - [Architecture](./docs/Architecture.md)
 - [Adapter Boundaries](./docs/Adapter-Boundaries.md)
 - [Migration Hook](./docs/Migration-Hook.md)

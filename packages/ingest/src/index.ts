@@ -1,31 +1,44 @@
-import type { MachineSpec } from "@rules-bench/contracts";
+import type {
+  BenchDiagnostic,
+  MachineSpec,
+  ProvenanceLink,
+  SourceReference,
+} from "@rules-bench/contracts";
 
 export type IngestedRuleFragment = {
   id: string;
   sourceText: string;
   inferredMeaning: string;
+  provenance: ProvenanceLink[];
+  proposedRuleIds: string[];
 };
 
-export type IngestedAmbiguity = {
+export type ClarificationPrompt = {
   id: string;
-  message: string;
+  question: string;
   relatedFragmentIds: string[];
+  relatedDiagnosticIds: string[];
 };
 
 export type IngestionDraft = {
   sourceText: string;
+  sourceReferences: SourceReference[];
   fragments: IngestedRuleFragment[];
-  ambiguities: IngestedAmbiguity[];
-  contradictions: string[];
+  diagnostics: BenchDiagnostic[];
+  clarificationPrompts: ClarificationPrompt[];
   machine: MachineSpec;
 };
 
-export function createPlaceholderIngestionDraft(sourceText: string, machine: MachineSpec): IngestionDraft {
+export function createPlaceholderIngestionDraft(
+  sourceText: string,
+  machine: MachineSpec,
+): IngestionDraft {
   return {
     sourceText,
+    sourceReferences: machine.sourceReferences,
     fragments: [],
-    ambiguities: [],
-    contradictions: [],
+    diagnostics: machine.diagnostics,
+    clarificationPrompts: [],
     machine,
   };
 }

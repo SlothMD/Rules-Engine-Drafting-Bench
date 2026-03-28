@@ -22,6 +22,7 @@ This boundary is responsible for accepting rules in natural language and produci
 - Immediately flag contradictions.
 - Allow the user to correct the inferred encoding.
 - Preserve traceability from source rule statement to inferred machine element whenever possible.
+- Preserve enough semantics that the formal encoding can be translated back into human-readable rules.
 
 ### Ideal Future Behavior
 
@@ -48,12 +49,15 @@ This boundary is responsible for taking a formalized machine/rules model and exe
 - Run automated simulation batches.
 - Emit normalized traces that can be visualized by the bench.
 - Return stable aggregate summaries for comparison.
+- Support relatively large-repetition runs with low setup friction.
+- Emit enough metadata to tie observed flow back to the rule or rules that caused it.
 
 ### Ideal Future Behavior
 
 - Support multiple engines and game genres through a common adapter contract.
 - Allow hot-swapping between baseline and candidate rule sets.
 - Support richer evaluation scenarios without changing the bench UI model.
+- Support expected-versus-actual comparisons once intent modeling exists, without invalidating the base trace contract.
 
 ## Boundary 3: User Correction Layer
 

@@ -74,5 +74,8 @@ Specifically post-MVP:
 - This is expressly a design and engine-inspection tool.
 - It is not primarily a content-authoring suite, player-facing companion, or polished game client.
 - Its value comes from turning rules into inspectable structure and turning outcomes into comparable evidence.
+- Free text is an input and evidence layer, not canonical executable truth.
+- The tool is intended to use deterministic logic where possible and LLM assistance where needed, especially in rule encoding and ambiguity resolution.
 - Detailed project constraints live in [Constraints](./Constraints.md).
 - Adoption goals live in [Success Criteria](./Success-Criteria.md).
+- AI and resolution notes live in [AI And Resolution Notes](./AI-And-Resolution-Notes.md).
