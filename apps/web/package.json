@@ -1,0 +1,28 @@
+{
+  "name": "@rules-bench/web",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "check": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@rules-bench/contracts": "file:../../packages/contracts",
+    "@rules-bench/core": "file:../../packages/core",
+    "@xstate/graph": "^3.0.4",
+    "@xyflow/react": "^12.10.2",
+    "elkjs": "^0.11.1",
+    "react": "^19.1.0",
+    "react-dom": "^19.1.0",
+    "xstate": "^5.29.0"
+  },
+  "devDependencies": {
+    "@types/react": "^19.1.2",
+    "@types/react-dom": "^19.1.2",
+    "@vitejs/plugin-react": "^5.0.4",
+    "typescript": "^5.8.3",
+    "vite": "^7.0.6"
+  }
+}

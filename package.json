@@ -1,0 +1,15 @@
+{
+  "name": "rules-engine-drafting-bench",
+  "private": true,
+  "version": "0.1.0",
+  "description": "Bench for modeling, visualizing, simulating, and iterating on game rules engines.",
+  "workspaces": [
+    "apps/*",
+    "packages/*"
+  ],
+  "scripts": {
+    "dev": "npm run dev -w @rules-bench/web",
+    "build": "npm run build --workspaces --if-present",
+    "check": "npm run check --workspaces --if-present"
+  }
+}

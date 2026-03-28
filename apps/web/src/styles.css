@@ -1,0 +1,91 @@
+:root {
+  color-scheme: light;
+  --bg: #f2ede4;
+  --panel: rgba(255, 250, 242, 0.92);
+  --ink: #1e201e;
+  --muted: #666459;
+  --line: #d4cab7;
+  --accent: #2f5f4c;
+  --shadow: rgba(20, 24, 22, 0.08);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  color: var(--ink);
+  font-family: "Georgia Pro", Georgia, serif;
+  background:
+    radial-gradient(circle at top left, rgba(47, 95, 76, 0.12), transparent 22%),
+    radial-gradient(circle at top right, rgba(121, 72, 52, 0.12), transparent 24%),
+    linear-gradient(180deg, #f3eee6, #ece4d6);
+}
+
+.app-shell {
+  padding: 1rem;
+}
+
+.hero,
+.panel {
+  border: 1px solid var(--line);
+  border-radius: 16px;
+  background: var(--panel);
+  box-shadow: 0 8px 24px var(--shadow);
+}
+
+.hero {
+  padding: 1rem 1.1rem;
+  margin-bottom: 0.9rem;
+}
+
+.eyebrow {
+  margin: 0 0 0.3rem;
+  color: var(--muted);
+  font: 700 0.8rem/1 "Segoe UI", sans-serif;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+}
+
+.hero h1 {
+  margin: 0;
+}
+
+.lede {
+  max-width: 64rem;
+}
+
+.panel-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 0.8rem;
+}
+
+.panel {
+  padding: 0.9rem;
+}
+
+.panel h2 {
+  margin-top: 0;
+}
+
+pre {
+  overflow: auto;
+  padding: 0.8rem;
+  border-radius: 12px;
+  background: rgba(32, 36, 34, 0.06);
+  font: 12px/1.4 Consolas, monospace;
+}
+
+ul {
+  margin: 0;
+  padding-left: 1.1rem;
+}
+
+@media (max-width: 960px) {
+  .panel-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
