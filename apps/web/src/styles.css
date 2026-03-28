@@ -66,8 +66,78 @@ body {
   padding: 0.9rem;
 }
 
+.canvas-panel {
+  grid-column: 1 / -1;
+}
+
 .panel h2 {
   margin-top: 0;
+}
+
+.graph-shell {
+  height: 560px;
+  border: 1px solid rgba(31, 37, 34, 0.1);
+  border-radius: 14px;
+  overflow: hidden;
+  background:
+    radial-gradient(circle at top left, rgba(47, 95, 76, 0.06), transparent 24%),
+    linear-gradient(180deg, rgba(252, 248, 242, 0.92), rgba(244, 238, 228, 0.9));
+}
+
+.flow-node {
+  width: 240px;
+  min-height: 110px;
+  padding: 0.8rem;
+  border-radius: 16px;
+  border: 1px solid #d7ccb8;
+  background: rgba(255, 251, 244, 0.94);
+  box-shadow: 0 10px 22px rgba(18, 22, 20, 0.08);
+}
+
+.flow-node.phase {
+  border-color: rgba(47, 95, 76, 0.24);
+}
+
+.flow-node.decision {
+  border-color: rgba(126, 92, 54, 0.28);
+}
+
+.flow-node.terminal {
+  border-color: rgba(120, 54, 54, 0.28);
+}
+
+.flow-node-kind {
+  margin-bottom: 0.35rem;
+  color: var(--muted);
+  font: 700 0.74rem/1 "Segoe UI", sans-serif;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+}
+
+.flow-node-title {
+  margin-bottom: 0.6rem;
+  font-size: 1.05rem;
+  font-weight: 700;
+}
+
+.flow-node-metrics {
+  display: flex;
+  gap: 0.35rem;
+  flex-wrap: wrap;
+}
+
+.flow-node-metrics span {
+  padding: 0.24rem 0.45rem;
+  border-radius: 999px;
+  border: 1px solid rgba(31, 37, 34, 0.1);
+  background: rgba(246, 241, 232, 0.92);
+  font: 700 0.72rem/1 "Segoe UI", sans-serif;
+  color: #5b564d;
+}
+
+.flow-edge path {
+  stroke: #6a6459;
+  stroke-width: 1.8;
 }
 
 pre {
@@ -87,5 +157,8 @@ ul {
   .panel-grid {
     grid-template-columns: 1fr;
   }
-}
 
+  .graph-shell {
+    height: 460px;
+  }
+}

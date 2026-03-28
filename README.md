@@ -11,6 +11,16 @@ Create a clean landing place for:
 - rule-change proposals and rerun workflows
 - future engine adapters for games such as EcoMoguls
 
+## Core Docs
+
+- [Vision](./docs/Vision.md)
+- [Constraints](./docs/Constraints.md)
+- [Success Criteria](./docs/Success-Criteria.md)
+- [Requirements](./docs/Requirements.md)
+- [Architecture](./docs/Architecture.md)
+- [Adapter Boundaries](./docs/Adapter-Boundaries.md)
+- [Migration Hook](./docs/Migration-Hook.md)
+
 ## Current Stack Direction
 
 - `xstate`: executable state machine model
@@ -20,7 +30,7 @@ Create a clean landing place for:
 
 ## Current Status
 
-- scaffolded workspace only
-- requirements and architecture docs in `docs/`
+- scaffolded workspace with a first-pass graph canvas
+- product-definition docs in `docs/`
+- placeholder ingestion boundary package present
 - no migrated game engine code yet
-

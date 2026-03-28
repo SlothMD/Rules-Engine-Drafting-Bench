@@ -1,0 +1,12 @@
+{
+  "name": "@rules-bench/ingest",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "exports": {
+    ".": "./src/index.ts"
+  },
+  "dependencies": {
+    "@rules-bench/contracts": "file:../contracts"
+  }
+}

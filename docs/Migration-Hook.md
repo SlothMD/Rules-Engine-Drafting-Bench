@@ -31,4 +31,4 @@ Migration should only begin after:
 2. simulation trace contract exists
 3. proposal comparison contract exists
 4. web bench can render placeholder data end-to-end
-
+5. ingestion boundary can emit a candidate machine with ambiguities and provenance

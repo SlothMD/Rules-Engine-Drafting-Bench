@@ -8,6 +8,8 @@
   - shared types for machine specs, traces, simulation summaries, and rule proposals
 - `packages/core`
   - machine loading, trace aggregation, overlay derivation, comparison helpers
+- `packages/ingest`
+  - natural-language ingestion, rule parsing, ambiguity detection, and correction scaffolding
 - `packages/engine-adapter`
   - stable adapter interface that game-specific engines will implement
 
@@ -57,9 +59,41 @@ Candidate rule patch against a named baseline:
 - candidate summary
 - comparison result
 
+### 5. Ingestion Result
+
+Normalized output of the rule-ingestion pipeline:
+
+- source text
+- source references and provenance
+- extracted rules fragments
+- inferred machine structure
+- ambiguity list
+- contradiction list
+- required user confirmations
+
 ## Adapter Contract Direction
 
 The bench should not require a game to adopt a specific rendering layer.
+
+There are two adapter boundaries to plan for:
+
+### 1. Ingestion Boundary
+
+Transforms natural-language rules into a candidate formal model.
+
+This boundary should eventually support:
+
+- text pasted directly by the user
+- uploaded rule documents after extraction
+- multiple input formats over time
+- best-guess machine inference
+- immediate ambiguity and contradiction reporting
+- provenance from source statement to inferred structure
+- an interview-style clarification layer later
+
+### 2. Engine Boundary
+
+Connects a formalized rule model to simulation and execution behavior.
 
 Each game adapter should provide:
 
@@ -76,5 +110,5 @@ Build the bench shell with:
 - placeholder machine graph
 - placeholder overlay data
 - placeholder proposal loop
+- placeholder ingestion pipeline contract
 - no migrated game logic yet
-
